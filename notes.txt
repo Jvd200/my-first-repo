@@ -1,1 +1,3 @@
  i am adding second line to notes
+
+edited in the github UI , to practice how it heplps
