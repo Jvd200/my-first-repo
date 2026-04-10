@@ -1,9 +1,1 @@
- i am adding second line to notes
-
-edited in the github UI , to practice how it heplps
-<<<<<<< HEAD
-I need to test feature
-=======
- now i will add notes to featur
->>>>>>> feature
-Main branch is king
+Add some text
