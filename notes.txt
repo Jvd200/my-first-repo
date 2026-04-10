@@ -6,3 +6,4 @@ I need to test feature
 =======
  now i will add notes to featur
 >>>>>>> feature
+Main branch is king
